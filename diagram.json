@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 335.82,
+      "left": -5.03,
+      "rotate": 90,
+      "attrs": {}
+    },
+    { "type": "wokwi-ili9341", "id": "lcd1", "top": -18.4, "left": 182.1, "attrs": {} },
+    { "type": "wokwi-microsd-card", "id": "sd1", "top": 259.43, "left": -143.93, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "lcd1:MOSI", "esp:11", "green", [ "v9.6", "h-288.01", "v147" ] ],
+    [ "sd1:DI", "esp:11", "green", [ "h57.6", "v108.51" ] ],
+    [ "sd1:SCK", "esp:12", "green", [ "h0" ] ],
+    [ "lcd1:SCK", "esp:12", "green", [ "h-307.21", "v156.6" ] ],
+    [ "sd1:DO", "esp:13", "green", [ "h0" ] ],
+    [ "lcd1:MISO", "esp:13", "green", [ "v38.4", "h-297.61" ] ],
+    [ "esp:10", "lcd1:CS", "green", [ "v-137.4", "h247.11" ] ],
+    [ "lcd1:D/C", "esp:9", "green", [ "v28.8", "h-256.71" ] ],
+    [ "lcd1:RST", "esp:8", "green", [ "v48", "h-218.31" ] ],
+    [ "sd1:CS", "esp:14", "green", [ "h0" ] ],
+    [ "sd1:VCC", "esp:3V3.1", "red", [ "h0" ] ],
+    [ "sd1:GND", "esp:GND.1", "black", [ "h0" ] ],
+    [ "lcd1:VCC", "esp:3V3.1", "red", [ "v0" ] ],
+    [ "lcd1:GND", "esp:GND.2", "black", [ "v0" ] ],
+    [ "esp:3V3.2", "lcd1:LED", "red", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
