@@ -1,5 +1,5 @@
 # TemPad-Loki
-A simple set of programs designed to display any image in a retero pixelateed format like the images in the TemPad in loki season 1 and 2
+A simple set of programs designed to display any image in a retero pixelateed format like the images in the TemPad in loki season 1 and 2. Best results in wokwi.com.
 # TemPad Display
 Loki-style amber dithered image display on an ESP32-S3 and an ILI9341 TFT.
 ## What it does
